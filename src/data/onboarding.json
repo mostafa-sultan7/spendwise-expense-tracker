@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "wallet",
+    "title": "Know where your money goes",
+    "body": "Record income and expenses in seconds and see your balance, monthly totals and spending by category at a glance."
+  },
+  {
+    "icon": "pie-chart",
+    "title": "Reports that make sense",
+    "body": "Daily, weekly and monthly summaries, month-to-month comparisons and your top spending categories."
+  },
+  {
+    "icon": "lock-closed",
+    "title": "Private by design",
+    "body": "Everything stays on this device. No accounts, no bank connections, no cloud. Export to CSV or JSON whenever you like."
+  }
+]
